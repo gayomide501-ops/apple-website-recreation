@@ -7,28 +7,32 @@
     <title>Where to Buy - Apple (NG)</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
     
     <!-- Navigation Bar -->
 <header>
-    <nav class="navbar">
+   
+<nav class="navbar">
 
-        <a href="#" class="apple-logo"></a>
+    <a href="#top" class="apple-logo" aria-label="Apple Home">
+    <img src="images/Apple-Logo.png" alt="Apple">
+    </a>
 
-        <ul class="nav-links">
-            <li><a href="#mac">Mac</a></li>
-            <li><a href="#ipad">iPad</a></li>
-            <li><a href="#iphone">iPhone</a></li>
-            <li><a href="#">Support</a></li>
-            <li><a href="#">Where to Buy</a></li>
-        </ul>
+    <ul class="nav-links">
+        <li><a href="#mac">Mac</a></li>
+        <li><a href="#ipad">iPad</a></li>
+        <li><a href="#iphone">iPhone</a></li>
+        <li><a href="https://support.apple.com/" target="_blank">Support</a></li>
+        <li><a href="#resellers">Where to Buy</a></li>
+    </ul>
 
-        <a href="#" class="search-icon">
-            &#8981;
-        </a>
+    <a href="https://www.apple.com/ng/search/" class="search-icon" target="_blank" aria-label="Search Apple">
+        &#8981;
+    </a>
 
-    </nav>
+</nav>
 </header>
+
 
 
     <!-- Main Content -->
@@ -453,20 +457,127 @@
 
 </section>
 
-    </main>
+<!-- Apple Resellers Section -->
+<section class="reseller-cards-section">
 
-    <!-- Footer -->
-    <footer class="footer">
+    <h2>Apple resellers in Nigeria</h2>
+
+    <div class="reseller-container">
+
+        <!-- iStore -->
+        <div class="reseller-card">
+            <div class="reseller-image">
+                <img src="images/istore.png" alt="iStore Premium Reseller">
+            </div>
+
+            <div class="reseller-info">
+                <h3>iStore</h3>
+                <a href="https://www.istore.com.ng/" target="_blank">Buy ↗</a>
+            </div>
+        </div>
+
+        <!-- iConnect -->
+        <div class="reseller-card">
+            <div class="reseller-image iconnect-bg">
+                <img src="images/iconnect.png" alt="iConnect Authorized Reseller">
+            </div>
+
+            <div class="reseller-info">
+                <h3>iConnect</h3>
+                <a href="https://iconnectng.com/" target="_blank">Buy ↗</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Reseller Call-to-Action Banner -->
+<section class="reseller-cta">
+    <div class="reseller-cta-container">
+
+        <h2>Find an Apple reseller near you.</h2>
+
+        <p>
+            Get help choosing the right Apple products from an authorized reseller.
+        </p>
+
+        <a href="https://locate.apple.com/ng/en/sales/"
+           class="reseller-cta-button">
+            Find a reseller
+        </a>
+
+    </div>
+</section>
+
+
+</main>
+
+    
+<!-- Footer -->
+<footer class="footer">
+
+    <!-- Breadcrumb Navigation -->
+    <div class="footer-breadcrumb">
+        <a href="#top" class="footer-apple-logo"></a>
+        <span>›</span>
+        <span>Where to Buy</span>
+    </div>
+
+    <!-- Footer Navigation -->
+    <div class="footer-navigation">
+
+        <div class="footer-column">
+            <h4>Explore</h4>
+            <a href="#mac">Mac</a>
+            <a href="#ipad">iPad</a>
+            <a href="#iphone">iPhone</a>
+        </div>
+
+        <div class="footer-column">
+            <h4>Account</h4>
+            <a href="https://account.apple.com/">Manage Your Apple Account</a>
+            <a href="https://www.icloud.com/">iCloud.com</a>
+        </div>
+
+        <div class="footer-column">
+            <h4>Apple Values</h4>
+            <a href="https://www.apple.com/legal/privacy/">Privacy</a>
+        </div>
+
+        <div class="footer-column">
+            <h4>About Apple</h4>
+            <a href="https://www.apple.com/newsroom/">Newsroom</a>
+            <a href="https://www.apple.com/leadership/">Apple Leadership</a>
+            <a href="https://www.apple.com/careers/">Career Opportunities</a>
+            <a href="https://investor.apple.com/">Investors</a>
+            <a href="https://www.apple.com/compliance/">Ethics &amp; Compliance</a>
+        </div>
+
+    </div>
+
+    <!-- Retailer Information -->
+    <div class="footer-retailer">
+        <p>Find a retailer near you</p>
+        <a href="https://locate.apple.com/ng/en/sales/">
+            Nigeria
+        </a>
+    </div>
+
+    <!-- Copyright and Legal Links -->
+    <div class="footer-bottom">
         <p>Copyright © 2026 Apple Inc. All rights reserved.</p>
 
-        <div class="footer-links">
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms of Use</a>
-            <a href="#">Sales and Refunds</a>
-            <a href="#">Legal</a>
-            <a href="#">Site Map</a>
+        <div class="footer-bottom-links">
+            <a href="https://www.apple.com/legal/terms/site.html">Terms of Use</a>
+            <a href="https://www.apple.com/ng/sitemap/">Site Map</a>
         </div>
-    </footer>
+
+        <span class="footer-country">Nigeria</span>
+    </div>
+
+</footer>
 
 </body>
 </html>
