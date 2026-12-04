@@ -795,3 +795,21 @@ main:has(#iphone-tab:checked) #ipad {
         font-size: 30px;
     }
 }
+
+/* Footer Apple Logo */
+.footer-apple-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    flex-shrink: 0;
+}
+
+.footer-apple-logo img {
+    display: block;
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
