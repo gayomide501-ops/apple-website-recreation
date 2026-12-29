@@ -964,3 +964,100 @@ main:has(#iphone-tab:checked) #ipad {
 .nav-links label:hover {
     color: #888888;
 }
+
+
+/* Reseller Near You Section */
+.reseller-near-you {
+    background-color: #ffffff;
+    padding: 0 6.25% 100px;
+}
+
+.reseller-near-you-content {
+    max-width: 1426px;
+    margin: 0 auto;
+}
+
+.reseller-near-you h2 {
+    font-size: 60px;
+    font-weight: 600;
+    letter-spacing: -2px;
+    line-height: 1.15;
+    color: #1d1d1f;
+    margin-bottom: 42px;
+}
+
+.reseller-near-you p {
+    font-size: 26px;
+    line-height: 1.4;
+    color: #1d1d1f;
+    margin-bottom: 28px;
+}
+
+.find-reseller-button {
+    display: inline-block;
+    background-color: #0071e3;
+    color: #ffffff;
+    padding: 12px 22px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 400;
+}
+
+.find-reseller-button:hover {
+    background-color: #0077ed;
+}
+
+/* Product Availability Disclaimer */
+.footer-disclaimer {
+    padding: 0 3.2% 26px;
+    border-bottom: 1px solid #d2d2d7;
+    margin-bottom: 25px;
+}
+
+.footer-disclaimer p {
+    font-size: 16px;
+    color: #6e6e73;
+    line-height: 1.5;
+}
+
+/* Responsive Reseller Section */
+@media (max-width: 768px) {
+    .reseller-near-you {
+        padding: 0 5% 65px;
+    }
+
+    .reseller-near-you h2 {
+        font-size: 38px;
+        letter-spacing: -1px;
+        margin-bottom: 25px;
+    }
+
+    .reseller-near-you p {
+        font-size: 19px;
+        margin-bottom: 25px;
+    }
+
+    .footer-disclaimer {
+        padding: 0 0 20px;
+    }
+
+    .footer-disclaimer p {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .reseller-near-you h2 {
+        font-size: 32px;
+    }
+
+    .reseller-near-you p {
+        font-size: 17px;
+    }
+}
+
+/* Background for Product Display Sections */
+.product-section {
+    background-color: #f5f5f7;
+}
